@@ -1,8 +1,8 @@
-SOC Analyst L1 Lab
+# SOC Analyst L1 Lab
 
 Laboratorio práctico de ciberseguridad orientado a mi formación como Analista SOC, documentando ejercicios de monitoreo, triaje de alertas, análisis de logs y respuesta a incidentes, aplicando metodologías y formatos de reporte propios de la industria.
 
-Sobre este repositorio
+## Sobre este repositorio
 
 Soy estudiante de segundo año de la carrera de Ciberseguridad. Cuento con una base teórica sólida (tipos de malware, fundamentos de redes, conceptos de seguridad defensiva y ofensiva), pero aún me falta desarrollar experiencia práctica real.
 
@@ -10,26 +10,28 @@ Este repositorio documenta ese proceso: cada laboratorio que realizo —ya sea u
 
 El objetivo final es construir un portafolio de evidencia práctica verificable, de cara a postulaciones a puestos de Analista SOC (Nivel 1).
 
-Entorno de laboratorio
+## Entorno de laboratorio
 
-Todos los ejercicios se realizan en un entorno aislado y controlado, sin afectar sistemas de terceros. El detalle completo de la infraestructura (máquinas virtuales, topología de red, herramientas instaladas) está documentado en lab-setup.md.
+Todos los ejercicios se realizan en un entorno aislado y controlado, sin afectar sistemas de terceros. El detalle completo de la infraestructura (máquinas virtuales, topología de red, herramientas instaladas) está documentado en [`lab-setup.md`](./lab-setup.md).
 
-Metodología
+## Metodología
 
 Cada laboratorio documentado en este repositorio sigue una estructura fija, pensada para reflejar cómo se reporta un hallazgo en un entorno profesional real:
 
-Objetivo — qué se buscaba investigar o simular
-Entorno del laboratorio — máquinas y herramientas involucradas
-Herramientas utilizadas
-Proceso de investigación / ejecución
-Hallazgos
-Indicadores de Compromiso (IOCs) — cuando aplique
-Mapeo a MITRE ATT&CK — cuando aplique
-Conclusión y recomendaciones
+1. **Objetivo** — qué se buscaba investigar o simular
+2. **Entorno del laboratorio** — máquinas y herramientas involucradas
+3. **Herramientas utilizadas**
+4. **Proceso de investigación / ejecución**
+5. **Hallazgos**
+6. **Indicadores de Compromiso (IOCs)** — cuando aplique
+7. **Mapeo a MITRE ATT&CK** — cuando aplique
+8. **Conclusión y recomendaciones**
 
 Cuando una sección no aplica a un ejercicio puntual (por ejemplo, un ejercicio de triaje sin IOCs claros), se deja explícitamente aclarado en vez de omitirse sin explicación.
 
-Estructura del repositorio
+## Estructura del repositorio
+
+```
 soc-analyst-labs/
 │
 ├── README.md
@@ -44,17 +46,23 @@ soc-analyst-labs/
 │   └── evidencia/
 │
 └── ...
-Progreso
-Estado	Significado
-✅	Completado y documentado
-🔄	En progreso
-📋	Planeado
-Laboratorio	Estado
-Configuración del entorno (lab-setup.md)	🔄
-Primer ejercicio de triaje	📋
+```
 
-Este repositorio se actualiza de forma progresiva a medida que avanzo en mi formación práctica. El trabajo planeado se etiqueta como tal y no se presenta como experiencia ya completada.
+## Progreso
 
-Contacto
+| Estado | Significado |
+|---|---|
+| ✅ | Completado y documentado |
+| 🔄 | En progreso |
+| 📋 | Planeado |
 
-LinkedIn · Agustin Palavecino
+| Laboratorio | Estado |
+|---|---|
+| Configuración del entorno (lab-setup.md) | 🔄 |
+| Primer ejercicio de triaje | 📋 |
+
+*Este repositorio se actualiza de forma progresiva a medida que avanzo en mi formación práctica. El trabajo planeado se etiqueta como tal y no se presenta como experiencia ya completada.*
+
+## Contacto
+
+[LinkedIn](#) · [Agustín Palavecino](#)
