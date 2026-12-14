@@ -38,7 +38,6 @@ soc-analyst-labs/
 ├── lab-setup.md
 ├── templates/
 │   └── report-template.md    ← formato base de cada informe
-│   └── README.md
 │
 ├── 01-nombre-del-laboratorio/
 │   ├── README.md
