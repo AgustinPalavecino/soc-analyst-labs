@@ -12,7 +12,7 @@ El objetivo final es construir un portafolio de evidencia práctica verificable,
 
 ## Entorno de laboratorio
 
-Todos los ejercicios se realizan en un entorno aislado y controlado, sin afectar sistemas de terceros. El detalle completo de la infraestructura (máquinas virtuales, topología de red, herramientas instaladas) está documentado en [`lab-setup.md`](./lab-setup.md).
+Todos los ejercicios se realizan en un entorno aislado y controlado, sin afectar sistemas de terceros: un SIEM (Wazuh), un endpoint Windows 11 con Sysmon y un equipo atacante (Kali Linux), conectados en una red virtual propia. El detalle completo de la infraestructura (máquinas virtuales, topología de red, herramientas instaladas) está documentado en [`lab-setup.md`](./lab-setup.md).
 
 ## Metodología
 
@@ -36,6 +36,8 @@ soc-analyst-labs/
 │
 ├── README.md
 ├── lab-setup.md
+├── _plantilla/            ← estructura base para cada laboratorio nuevo
+│   └── README.md
 │
 ├── 01-nombre-del-laboratorio/
 │   ├── README.md
@@ -58,8 +60,9 @@ soc-analyst-labs/
 
 | Laboratorio | Estado |
 |---|---|
-| Configuración del entorno (lab-setup.md) | 🔄 |
-| Primer ejercicio de triaje | 📋 |
+| Configuración del entorno ([lab-setup.md](./lab-setup.md)) | ✅ |
+| 01 — Reconocimiento con Nmap y detección | 📋 |
+| 02 — Fuerza bruta de inicio de sesión (eventos 4625) | 📋 |
 
 *Este repositorio se actualiza de forma progresiva a medida que avanzo en mi formación práctica. El trabajo planeado se etiqueta como tal y no se presenta como experiencia ya completada.*
 
