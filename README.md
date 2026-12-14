@@ -36,7 +36,8 @@ soc-analyst-labs/
 │
 ├── README.md
 ├── lab-setup.md
-├── _plantilla/            ← estructura base para cada laboratorio nuevo
+├── templates/
+│   └── report-template.md    ← formato base de cada informe
 │   └── README.md
 │
 ├── 01-nombre-del-laboratorio/
