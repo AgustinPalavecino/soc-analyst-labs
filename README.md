@@ -12,7 +12,8 @@ El objetivo final es construir un portafolio de evidencia práctica verificable,
 
 ## Entorno de laboratorio
 
-Todos los ejercicios se realizan en un entorno aislado y controlado, sin afectar sistemas de terceros: un SIEM (Wazuh), un endpoint Windows 11 con Sysmon y un equipo atacante (Kali Linux), conectados en una red virtual propia. El detalle completo de la infraestructura (máquinas virtuales, topología de red, herramientas instaladas) está documentado en [`lab-setup.md`](./lab-setup.md).
+Todos los ejercicios se realizan en un entorno virtualizado y controlado, sin afectar sistemas de terceros: un SIEM (Wazuh), un endpoint Windows 11 con Sysmon y un equipo atacante (Kali Linux), conectados en una red NAT de VirtualBox. Las maquinas se comunican entre si y tienen salida a internet, pero no aceptan conexiones entrantes desde el exterior, salvo el dashboard del SIEM, accesible unicamente desde el equipo anfitrion.
+El detalle completo de la infraestructura (máquinas virtuales, topología de red, herramientas instaladas) está documentado en [`lab-setup.md`](./lab-setup.md).
 
 ## Metodología
 
