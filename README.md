@@ -69,4 +69,4 @@ soc-analyst-labs/
 
 ## Contacto
 
-[LinkedIn](#) · [Agustín Palavecino](#)
+- LinkedIn: [Agustín Palavecino](https://www.linkedin.com/in/agustin--palavecino/)
